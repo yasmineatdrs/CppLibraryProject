@@ -1,0 +1,11 @@
+# Exécutable
+library
+library.exe
+
+# Fichiers générés
+library.txt
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
